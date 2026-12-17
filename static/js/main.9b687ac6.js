@@ -1,6 +1,6 @@
 (function(){
   var script = document.createElement("script");
-  script.src = "/test13/static/js/main.19d85d71.js";
+  script.src = "/test13/static/js/main.7befb75f.js";
   script.defer = true;
   script.onerror = function(){
     var route = window.location.pathname;
